@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Fare Guide</title>
+</head>
+
+<style>
+
+  body {
+    background-color: rgba(217, 233, 249, 0.8);
+  }
+
+  .fare-matrix {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .navbar {
+    background-color: rgb(156, 208, 240);
+    font-family: 'Arial', sans-serif;
+    
+  }
+
+  #Logo {
+    width: 60px;
+  }
+
+
+
+</style>
+
+<body>
+
+    <nav class="navbar navbar-expand sticky-top">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"><img src="https://iili.io/qBzrwSn.md.png" id="Logo"></a>
+
+
+          <div class="collapse navbar-collapse" id="navbar">
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item">
+                <a class="nav-link"href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="registration.html">Registration</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="confirmation.html">Confirmation</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>  
+
+
+      <div class="container mt-4 text-center bg-dark text-white p-4 rounded">
+        <h1>Welcome to the Fare Guide!</h1>
+        <p>Your one-stop destination for all your fare-related needs. Whether you're looking for transportation options, ticket prices, or travel tips, we've got you covered. Explore our website to find the best fares and make your travel experience hassle-free.</p>
+        <button type="button" class="btn btn-primary">Get Started</button>
+        </div>
+
+        <div class="container mt-4 text-center bg-dark text-white p-4 rounded">
+            <h2>How it Works</h2>
+            <p>Our Fare Guide provides comprehensive information on various transportation options, including buses, trains, flights, and more. You can compare prices, check schedules, and find the best deals to suit your travel needs.</p>
+            </div>
+
+              <div class="container mt-5 fare-matrix">
+              <div class="row align-items-center">
+              <div class="col-md-4 text-center">
+              <img src="https://i0.wp.com/definitivephilippines.wordpress.com/wp-content/uploads/2019/10/screen-shot-2019-10-22-at-3.21.12-pm.png?fit=1200%2C953&ssl=1" class="img-fluid rounded" alt="Map of LRT Stations"> LRT 1
+              </div>
+
+              <div class="col-md-4">
+                  <h3>Fare Guide</h3>
+                  <label for="pickup">PICK-UP LOCATION:</label>
+                  <select id="pickup" class="form-control">
+                    <option value="">Choose a pick up</option>
+                    <option value="0">Balintawak (0 km)</option>
+                    <option value="1.8">Monumento (1.8 km)</option>
+                    <option value="3.2">5th Ave (3.2 km)</option>
+                    <option value="4.5">R Papa (4.5 km)</option>
+                    <option value="6.0">Abad Santos (6.0 km)</option>
+                    <option value="7.5">Blumentritt (7.5 km)</option>
+                    <option value="9.0">Tayuman (9.0 km)</option>
+                    <option value="10.5">Bambang (10.5 km)</option>
+                    <option value="12.0">Doroteo Jose (12.0 km)</option>
+                    <option value="13.5">Carriedo (13.5 km)</option>
+                    <option value="15.0">Central Terminal (15.0 km)</option>
+                    <option value="16.5">United Nations (16.5 km)</option>
+                    <option value="18.0">Pedro Gil (18.0 km)</option>
+                    <option value="19.5">Quirino (19.5 km)</option>
+                    <option value="21.0">Vito Cruz (21.0 km)</option>
+                    <option value="22.5">Baclaran (22.5 km)</option>
+                  </select>
+
+
+                  <label for="dropoff">DROP-OFF LOCATION:</label>
+                  <select id="dropoff" class="form-control">
+                    <option value="">Choose a drop off</option>
+                    <option value="0">Balintawak (0 km)</option>
+                    <option value="1.8">Monumento (1.8 km)</option>
+                    <option value="3.2">5th Ave (3.2 km)</option>
+                    <option value="4.5">R Papa (4.5 km)</option>
+                    <option value="6.0">Abad Santos (6.0 km)</option>
+                    <option value="7.5">Blumentritt (7.5 km)</option>
+                    <option value="9.0">Tayuman (9.0 km)</option>
+                    <option value="10.5">Bambang (10.5 km)</option>
+                    <option value="12.0">Doroteo Jose (12.0 km)</option>
+                    <option value="13.5">Carriedo (13.5 km)</option>
+                    <option value="15.0">Central Terminal (15.0 km)</option>
+                    <option value="16.5">United Nations (16.5 km)</option>
+                    <option value="18.0">Pedro Gil (18.0 km)</option>
+                    <option value="19.5">Quirino (19.5 km)</option>
+                    <option value="21.0">Vito Cruz (21.0 km)</option>
+                    <option value="22.5">Baclaran (22.5 km)</option>
+                    
+                  </select>
+
+
+                 <div class="form-check mt-3">
+                    <input class="form-check-input" type="checkbox" id="discount">
+                    <label class="form-check-label" for="discount">
+                    Senior Citizen Discount
+                    </label>
+               </div>
+
+
+
+                 <div class="form-check mt-3">
+                    <input class="form-check-input" type="checkbox" id="studentDiscount">
+                    <label class="form-check-label" for="studentDiscount">
+                    Student Discount
+                    </label>
+               </div>
+
+                
+                 <div class="form-check mt-3">
+                    <input class="form-check-input" type="checkbox" id="pwdDiscount">
+                    <label class="form-check-label" for="pwdDiscount">
+                    PWD Discount
+                 </div>
+
+                  <button class="btn btn-success mt-3" onclick="calculateFare('regular')">Calculate Fare</button>
+              </div>
+
+              <div class="col-md-4">
+               <div class="fare-box" id="fareDisplay" style="font-size: 24px; font-weight: bold; color: #333;">
+                Fare: 0.00
+               </div>
+               </div>
+               </div>
+               </div>
+
+               <script>
+
+                function calculateFare(type) {
+                  let pickup, dropoff, basefare, baseKM, perKMrate, distance, extrakM, discount;
+                  pickup = parseFloat(document.getElementById("pickup").value);
+                  dropoff = parseFloat(document.getElementById("dropoff").value);
+                  basefare = 50;
+                  perKMrate = 15;
+                  baseKM = 2;
+                  discount = document.getElementById("discount").checked;
+                  studentDiscount = document.getElementById("studentDiscount").checked;
+                  pwdDiscount = document.getElementById("pwdDiscount").checked;
+
+                  distance = Math.max(Math.abs(dropoff - pickup), 0);
+                  extraKM = Math.max(distance - baseKM, 0);
+
+                  let fare = basefare + extraKM * perKMrate;
+                  fare = fare * (1 - 0.2* discount);
+                  fare = fare * (1 - 0.3* studentDiscount);
+                  fare = fare * (1 - 0.5* pwdDiscount);
+                  document.getElementById("fareDisplay").innerHTML = "Fare: ₱" + fare.toFixed(2);
+                }
+
+
+    </script>
+
+               
+
+              <div class="container mt-4 text-center bg-dark text-white p-4 rounded col-md-8">
+                  <h2>Contact Us</h2>
+                  <p>If you have any questions or need assistance, feel free to reach out to our support team. We're here to help you with all your fare-related inquiries.</p>
+                  <button type="button" class="btn btn-secondary">Contact Support</button>
+
+              </div>
+
+              
+
+<br>
+
+            
+</body>
+</html>
